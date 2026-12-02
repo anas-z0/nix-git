@@ -19,11 +19,11 @@
     "alacritty.src": {
       "flake": false,
       "locked": {
-        "lastModified": 1795017057,
-        "narHash": "sha256-6Oibc0UuNRZxcsitxmXxpZly2rXwZjPAS9VaxbetsvM=",
+        "lastModified": 1796167192,
+        "narHash": "sha256-3GGvyigX6F46Zz/h0pglO0CFvzALRO/fIIv4+CqrUaE=",
         "owner": "alacritty",
         "repo": "alacritty",
-        "rev": "791efff6d74c66bee390c259e322626ca93aadb6",
+        "rev": "a55e4c8f97dda10bf1dcc4c271ba4d4801fdac82",
         "type": "github"
       },
       "original": {
@@ -67,11 +67,11 @@
     "appmenu-glib-translator.src": {
       "flake": false,
       "locked": {
-        "lastModified": 1796117338,
-        "narHash": "sha256-lakRKvVP4Pyh0vjkuN8KYo65v8vfSmTg+CZU/0y6Q60=",
+        "lastModified": 1796152264,
+        "narHash": "sha256-FZWY/1EtzS7RaLrrw4aDnWDWrv3KmjTDCAbDdE1XgI8=",
         "owner": "vala-panel-project",
         "repo": "vala-panel-appmenu",
-        "rev": "0b76031b20991478365c9d9498b5db039cc47c81",
+        "rev": "34b4413f943dd9efc16464232b55bc6144ccf66e",
         "type": "gitlab"
       },
       "original": {
@@ -100,11 +100,11 @@
       "flake": false,
       "locked": {
         "host": "gitlab.freedesktop.org",
-        "lastModified": 1796131030,
-        "narHash": "sha256-vQHpTcxikcY7aUHqkaH6padtFeUlFz7foLvkaRlmsek=",
+        "lastModified": 1796220683,
+        "narHash": "sha256-0DxGw3emza4n5CWATqwTlmOYuD77tDhBPrclG7u9W8c=",
         "owner": "mesa",
         "repo": "mesa",
-        "rev": "d6231a08ba3ac2816b0a1edebc98a163d3247dce",
+        "rev": "4fab4a5fda2cc95fcefc8415d6cdc1d921c8c0e6",
         "type": "gitlab"
       },
       "original": {
@@ -130,11 +130,11 @@
       "flake": false,
       "locked": {
         "host": "gitlab.freedesktop.org",
-        "lastModified": 1796115161,
-        "narHash": "sha256-PLsbMzP3jpsDOwQoGMspB8kyEhUJyswWvRoTpcNa11M=",
+        "lastModified": 1796148017,
+        "narHash": "sha256-09+uRU+WlaHoP8AQXlu9Qzf3EcAGelld1ZPZV7jJ+jw=",
         "owner": "wlroots",
         "repo": "wlroots",
-        "rev": "3a4773d89a465841e5fdecbe420f1ab6c0041277",
+        "rev": "f5c44b24c7fca85e2be99857675014c32dd8daf3",
         "type": "gitlab"
       },
       "original": {
