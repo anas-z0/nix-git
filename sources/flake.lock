@@ -67,11 +67,11 @@
     "appmenu-glib-translator.src": {
       "flake": false,
       "locked": {
-        "lastModified": 1796921425,
-        "narHash": "sha256-L/ZjPsCkYq+r97NJwaS4myzWjBETrN7qmn/TaiJyzZQ=",
+        "lastModified": 1797282595,
+        "narHash": "sha256-cH4eun72x8oXAf/Yz724G4PGHpBd6B7KxQjKOYD9mvI=",
         "owner": "vala-panel-project",
         "repo": "vala-panel-appmenu",
-        "rev": "d7feefb91985407d437444fd2a61baecfa43dce1",
+        "rev": "c9550e83c25699e23df6c63be8fc3d2082df6814",
         "type": "gitlab"
       },
       "original": {
@@ -100,11 +100,11 @@
       "flake": false,
       "locked": {
         "host": "gitlab.freedesktop.org",
-        "lastModified": 1797247531,
-        "narHash": "sha256-F7kSSPecI8yNTdOUn8u0NUdI6v/8GBI/6OvWk2K1lgc=",
+        "lastModified": 1797340168,
+        "narHash": "sha256-KlToAI5MJJ+oFTnriEXYrNtXejyiP1wUDt2Ncjw/IuM=",
         "owner": "mesa",
         "repo": "mesa",
-        "rev": "f8c9e3d52782c4ccf0607bec83849271c8e9a5ee",
+        "rev": "3f9fcadebc37ff573dea8afbb32a29303db6aecb",
         "type": "gitlab"
       },
       "original": {
@@ -130,11 +130,11 @@
       "flake": false,
       "locked": {
         "host": "gitlab.freedesktop.org",
-        "lastModified": 1797236949,
-        "narHash": "sha256-K+MPDjeeeuV0ebicgNzAWYKhWkFy6vPReuS25wnCXOM=",
+        "lastModified": 1797329885,
+        "narHash": "sha256-IFoIH0hKSVycQ7Se0/O2rDM7tOgUcbsHqdeiZwb9nzo=",
         "owner": "wlroots",
         "repo": "wlroots",
-        "rev": "f72f25fc3662ebeb007a6b670eab482e1ade9ead",
+        "rev": "f4c2dca32d7fc534aa4e330ae192e498d1b9c7a6",
         "type": "gitlab"
       },
       "original": {
