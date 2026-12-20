@@ -130,11 +130,11 @@
       "flake": false,
       "locked": {
         "host": "gitlab.freedesktop.org",
-        "lastModified": 1797680194,
-        "narHash": "sha256-/Thi0f9MmtelxG754ON/i3XfwuuHYj+nwgKjAftXtfI=",
+        "lastModified": 1797759444,
+        "narHash": "sha256-dE2fDivx+/X5jH7EroVzsUaG2L3VpaoBjnfXQw86Dc4=",
         "owner": "wlroots",
         "repo": "wlroots",
-        "rev": "a4eec81e06dec52e26d3d4f7d823a34bd1b340bb",
+        "rev": "e83739d44a19a9a02a060ba31aeb2d850bf327c8",
         "type": "gitlab"
       },
       "original": {
