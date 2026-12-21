@@ -19,11 +19,11 @@
     "alacritty.src": {
       "flake": false,
       "locked": {
-        "lastModified": 1796929366,
-        "narHash": "sha256-etYfPDuKfiQYfv1aA6jIitYdR9C2FNgmfUtV+d1BJ1o=",
+        "lastModified": 1797804022,
+        "narHash": "sha256-mE/BQTku6Em4cT046VcPsDs8QvoY9eygBD5lxhCDLPw=",
         "owner": "alacritty",
         "repo": "alacritty",
-        "rev": "3eb15387addf2861e07fbc02c3aa628725199333",
+        "rev": "407c3980a89f5e938d0bc3facfa2222fe0af2a79",
         "type": "github"
       },
       "original": {
@@ -100,11 +100,11 @@
       "flake": false,
       "locked": {
         "host": "gitlab.freedesktop.org",
-        "lastModified": 1797794592,
-        "narHash": "sha256-8gL84RRUBpG1B8Tj+85DdXQSZhPqEioSeK0NHXF+4bg=",
+        "lastModified": 1797816079,
+        "narHash": "sha256-t8uatKRTsFQ2t3svmC2rqUPGsC9uvP6tGQrvmmOUxLE=",
         "owner": "mesa",
         "repo": "mesa",
-        "rev": "3d8cf514edb55209111fbda3dbc6d6cb48717af0",
+        "rev": "a9441627c9a2e98470315328e392680e56043a9a",
         "type": "gitlab"
       },
       "original": {
