@@ -51,11 +51,11 @@
     "ananicy-rules-cachyos.src": {
       "flake": false,
       "locked": {
-        "lastModified": 1798223673,
-        "narHash": "sha256-z7dPQ4gVzfPrtRL3NP6nw4R/w2IWuw+5C4d9voTUVjU=",
+        "lastModified": 1798252974,
+        "narHash": "sha256-eaJV/REI/X8mrYuCrbCQuuseHMUpVQKJwrl1AGpQVnw=",
         "owner": "CachyOS",
         "repo": "ananicy-rules",
-        "rev": "80f29a17290a09ad9156680c6038383c791301a8",
+        "rev": "fc705596091ce1eef82a68943951f0e649e0bb3e",
         "type": "github"
       },
       "original": {
@@ -101,7 +101,7 @@
       "locked": {
         "host": "gitlab.freedesktop.org",
         "lastModified": 1798208586,
-        "narHash": "sha256-RexpVsilAi4ruE+OiFAtYLKGvfuvl3WLwOFR5Ajt94Y=",
+        "narHash": "sha256-fcN7jsbpaY47g27yg1cdRn4BZA9lWjC24ShX5Mv6QuM=",
         "owner": "mesa",
         "repo": "mesa",
         "rev": "31ffcd5c6056fe6c07d7fca86ecef1ba7fc49183",
