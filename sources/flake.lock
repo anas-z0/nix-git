@@ -100,11 +100,11 @@
       "flake": false,
       "locked": {
         "host": "gitlab.freedesktop.org",
-        "lastModified": 1798369659,
-        "narHash": "sha256-quAAbxfxOn4Tvh4jA2IiYqnJnWDOANO1QFC6bgdYAF8=",
+        "lastModified": 1798384167,
+        "narHash": "sha256-SV7jvLxhcK5VeeyccPRiHhH0aqUVjZgfxvFqio3xHw8=",
         "owner": "mesa",
         "repo": "mesa",
-        "rev": "34e5db8952f1ab54c9559cb9c8580ab6acd25218",
+        "rev": "6bdce2d3e53f35b3bed209688bffe83c0757b272",
         "type": "gitlab"
       },
       "original": {
